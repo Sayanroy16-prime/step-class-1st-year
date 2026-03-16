@@ -1,12 +1,21 @@
 /**
- * OOPS Banner App - Use Case 1
- * Prints the literal text "OOPS" to the console.
+ * OOPS Banner App - Use Case 2
+ * Displays "OOPS" as a large ASCII art banner using * and spaces.
  * @author Eric
- * @version 1.0
+ * @version 2.0
  */
 public class OOPSBannerApp {
 
     public static void main(String[] args) {
-        System.out.println("OOPS");
+
+        // O
+        System.out.println("***   ***  ***  ***  ***   ***");
+        System.out.println("*  * *  * *   * *  * *  * *  *");
+        System.out.println("*  * *  * *   * *  * *  * *  *");
+        System.out.println("*  * *  * *   * ***  ***   ** ");
+        System.out.println("*  * *  * *   * *    *       *");
+        System.out.println("*  * *  * *   * *    *   *   *");
+        System.out.println("***   ***  ***  *    *    ***  ");
+
     }
 }
